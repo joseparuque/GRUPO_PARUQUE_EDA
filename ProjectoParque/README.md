@@ -5,7 +5,7 @@ Sistema de gestão de um parque de estacionamento com interface gráfica em Java
 
 O projecto foi desenvolvido no âmbito da disciplina de Estrutura de Dados e Algoritmos, no 2.º ano, com foco em Estruturas de Dados (Fila e Pilha).
 
----
+--------------
 
 ## Índice
 
